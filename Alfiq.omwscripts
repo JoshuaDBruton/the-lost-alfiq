@@ -1,0 +1,4 @@
+GLOBAL: scripts/alfiq/story.lua
+PLAYER: scripts/alfiq/player.lua
+PLAYER: scripts/alfiq/paws.lua
+NPC, CREATURE: scripts/alfiq/peace.lua

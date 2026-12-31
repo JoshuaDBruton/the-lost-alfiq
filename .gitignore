@@ -1,0 +1,5 @@
+/profile/
+__pycache__/
+*.pyc
+*.omwsave
+/alfiq_report.html
