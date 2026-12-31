@@ -1,5 +1,11 @@
 # The Lost Alfiq
 
+## Credits
+
+Thank you to [Tamriel Rebuilt](https://www.tamriel-rebuilt.org/) and the contributors to `Tamriel_Data` for the original Alfiq model and animations. We adapt those assets for a playable Alfiq in OpenMW. `Tamriel_Data` is a shared asset library for Tamriel Rebuilt and [Project Tamriel](https://www.project-tamriel.com/).
+
+The Lost Alfiq builds on the existing Dra'Vashai questline from Denis418's [Tamriel Rebuilt Introduction Quest: Help a Khajiit reach the City of Good People](https://www.nexusmods.com/morrowind/mods/50445).
+
 ## Play on Linux
 
 Use OpenMW 0.51.0, Python 3 and Bash. For the graphical launcher, install Zenity and xdg-utils.
